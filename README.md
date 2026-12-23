@@ -18,6 +18,10 @@ When using this tool, please change the UI language of the game NTE to Simplifie
   <br>
   <img alt="license" src="https://img.shields.io/github/license/nokiruy/Noki-NTE-Auto">
   <img alt="release" src="https://img.shields.io/github/v/release/nokiruy/Noki-NTE-Auto">
+  <br>
+  <a href="https://github.com/zzstar101/awesome-nte">
+    <img alt="Listed in Awesome NTE" src="https://raw.githubusercontent.com/zzstar101/awesome-nte/main/assets/badge-listed.svg">
+  </a>
 </p>
 
 <div align="center">
